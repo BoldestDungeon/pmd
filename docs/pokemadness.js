@@ -782,13 +782,13 @@ function pkmnImageDisplay() {
     output += `
 :has(.${charprefixes[0]} .i${dexIdInt}[open]) .hero-img,
 :has(.${charprefixes[1]} .i${dexIdInt}[open]) .friend-img {
-  background: url(https://pkmn.short.gy/${dexIdInt}.png);
+  background: url(//boldestdungeon.github.io/pmd/i/${dexIdInt}.png);
 }`
     for(let f=1; f<pkmn.forms.length; f++) {
       output += `
 :has(.${charprefixes[0]} .i${dexIdInt}.bv${f}[open]) .hero-img,
 :has(.${charprefixes[1]} .i${dexIdInt}.bv${f}[open]) .friend-img {
-  background: url(https://pkmn.short.gy/${dexIdInt}v${f}.png);
+  background: url(//boldestdungeon.github.io/pmd/i/${dexIdInt}v${f}.png);
 }`
     }
   }
@@ -900,7 +900,7 @@ ${pkmnPwdConfirm()}
     output += `
 :has(.${charprefixes[0]} .i${dexIdInt}[open]) {
   --${charprefixes[0]}mon: "${pkmn.name}";
-  --${charprefixes[0]}img: url(https://pkmn.short.gy/${p}.png);${pkmn.forms[0].form == 'default' ? '' : `
+  --${charprefixes[0]}img: url(//boldestdungeon.github.io/pmd/i/${p}.png);${pkmn.forms[0].form == 'default' ? '' : `
   --${charprefixes[1]}var: '${pkmn.forms[0].form }';`}
 }
 :has(.${charprefixes[1]} .i${dexIdInt}[open]) {

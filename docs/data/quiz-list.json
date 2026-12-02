@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Demo: Nature & Type",
+    "questions": [
+      {
+        "prompt": "Question 1",
+        "type": "nature+",
+        "answers": [
+          { "response": "Atk+ / Like Spicy", "val": "atk+" },
+          { "response": "Def+ / Like Sour", "val": "def+" },
+          { "response": "Speed+ / Like Sweet",  "val": "spd+" }
+        ]
+      },
+      {
+        "prompt": "Question 2a",
+        "type": "nature+",
+        "refinement": 1,
+        "require_answer": 0,
+        "answers": [
+          { "response": "Atk+ / Like Spicy",  "val": "atk+" },
+          { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk+" },
+          { "response": "Sp. Def+ / Like Bitter", "val": "sp_def+" }
+        ]
+      },
+      {
+        "prompt": "Question 2b",
+        "type": "nature+",
+        "refinement": 1,
+        "require_answer": 1,
+        "answers": [
+          { "response": "Def+ / Like Sour",  "val": "def+" },
+          { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk+" },
+          { "response": "Sp. Def+ / Like Bitter", "val": "sp_def+" }
+        ]
+      },
+      {
+        "prompt": "Question 2c",
+        "type": "nature+",
+        "refinement": 1,
+        "require_answer": 2,
+        "answers": [
+          { "response": "Spd+ / Like Sweet",  "val": "spd+" },
+          { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk+" },
+          { "response": "Sp. Def+ / Like Bitter", "val": "sp_def+" }
+        ]
+      },
+      {
+        "prompt": "Question 3",
+        "type": "nature-",
+        "answers": [
+          { "response": "Atk- / Dislike Spicy", "val": "atk-" },
+          { "response": "Def- / Dislike Sour", "val": "def-" },
+          { "response": "Speed- / Dislike Sweet",  "val": "spd-" }
+        ]
+      },
+      {
+        "prompt": "Question 4a",
+        "type": "nature-",
+        "require_answer": 0,
+        "answers": [
+          { "response": "Atk- / Dislike Spicy",  "val": "atk-" },
+          { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk-" },
+          { "response": "Sp. Def- / Dislike Bitter", "val": "sp_def-" }
+        ]
+      },
+      {
+        "prompt": "Question 4b",
+        "type": "nature-",
+        "require_answer": 1,
+        "answers": [
+          { "response": "Def- / Dislike Sour",  "val": "def-" },
+          { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk-" },
+          { "response": "Sp. Def- / Dislike Bitter", "val": "sp_def-" }
+        ]
+      },
+      {
+        "prompt": "Question 4c",
+        "type": "nature-",
+        "require_answer": 2,
+        "answers": [
+          { "response": "Spd- / Dislike Sweet",  "val": "spd-" },
+          { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk-" },
+          { "response": "Sp. Def- / Dislike Bitter", "val": "sp_def-" }
+        ]
+      },
+
+      {
+        "prompt": "Question 5",
+        "type": "type",
+        "answers": [
+          { "response": "Normal",  "val": 0 },
+          { "response": "Fighting",  "val": 1 },
+          { "response": "Flying", "val": 2 }
+        ]
+      },
+      {
+        "prompt": "Question 6",
+        "type": "type",
+        "answers": [
+          { "response": "Poison",  "val": 3 },
+          { "response": "Ground",  "val": 4 },
+          { "response": "Rock", "val": 5 }
+        ]
+      },
+      {
+        "prompt": "Question 7",
+        "type": "type",
+        "answers": [
+          { "response": "Bug",  "val": 6 },
+          { "response": "Ghost",  "val": 7 },
+          { "response": "Steel", "val": 8 }
+        ]
+      },
+      {
+        "prompt": "Question 8",
+        "type": "type",
+        "answers": [
+          { "response": "Fire",  "val": 9 },
+          { "response": "Water",  "val": 10 },
+          { "response": "Grass", "val": 11 }
+        ]
+      },
+      {
+        "prompt": "Question 9",
+        "type": "type",
+        "answers": [
+          { "response": "Electric",  "val": 12 },
+          { "response": "Psychic",  "val": 13 },
+          { "response": "Ice", "val": 14 }
+        ]
+      },
+      {
+        "prompt": "Question 10",
+        "type": "type",
+        "answers": [
+          { "response": "Dragon",  "val": 15 },
+          { "response": "Dark",  "val": 16 },
+          { "response": "Fairy", "val": 17 }
+        ]
+      },
+      {
+        "prompt": "Question 11",
+        "type": "type",
+        "refinement": 1,
+        "answers": [
+          { "response": "Normal",  "val": 0 },
+          { "response": "Fighting",  "val": 1 },
+          { "response": "Flying", "val": 2 },
+          { "response": "Poison",  "val": 3 },
+          { "response": "Ground",  "val": 4 },
+          { "response": "Rock", "val": 5 },
+          { "response": "Bug",  "val": 6 },
+          { "response": "Ghost",  "val": 7 },
+          { "response": "Steel", "val": 8 }
+        ]
+      },
+      {
+        "prompt": "Question 12",
+        "type": "type",
+        "refinement": 1,
+        "answers": [
+          { "response": "Fire",  "val": 9 },
+          { "response": "Water",  "val": 10 },
+          { "response": "Grass", "val": 11 },
+          { "response": "Electric",  "val": 12 },
+          { "response": "Psychic",  "val": 13 },
+          { "response": "Ice", "val": 14 },
+          { "response": "Dragon",  "val": 15 },
+          { "response": "Dark",  "val": 16 },
+          { "response": "Fairy", "val": 17 }
+        ]
+      },
+      {
+        "prompt": "Question 13",
+        "type": "type",
+        "refinement": 2,
+        "answers": [
+          { "response": "Normal",  "val": 0 },
+          { "response": "Fighting",  "val": 1 },
+          { "response": "Flying", "val": 2 },
+          { "response": "Poison",  "val": 3 },
+          { "response": "Ground",  "val": 4 },
+          { "response": "Rock", "val": 5 },
+          { "response": "Bug",  "val": 6 },
+          { "response": "Ghost",  "val": 7 },
+          { "response": "Steel", "val": 8 },
+          { "response": "Fire",  "val": 9 },
+          { "response": "Water",  "val": 10 },
+          { "response": "Grass", "val": 11 },
+          { "response": "Electric",  "val": 12 },
+          { "response": "Psychic",  "val": 13 },
+          { "response": "Ice", "val": 14 },
+          { "response": "Dragon",  "val": 15 },
+          { "response": "Dark",  "val": 16 },
+          { "response": "Fairy", "val": 17 }
+        ]
+      }
+    ]
+  }
+]

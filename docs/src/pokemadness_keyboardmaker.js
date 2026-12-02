@@ -1,3 +1,16 @@
+function generateGameStart() {
+  return `
+
+  `;
+}
+
+
+function generatePwdInputs(heroType) {
+  let charPwdHTML = '';
+
+  for(let c=0; c<charprefixes.length; ){}
+  
+}
 
 function generatePkmnList() {
   let rowCols = getRowCols();
