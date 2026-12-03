@@ -80,7 +80,19 @@ function generateAnswerHTML(answer, question) {
 }
 
 function generateNatureConfirmationHTML(quiz) {
+  const natureConfirmations = quiz.nature_confirmations || [];
+  const messages = [];
 
+  // Note: natures is defined in pokemadness_consts.js
+  for(let n=0; n<natures.length; n++) {
+    const nature = natures[n];
+    const natureMessages = natureConfirmations.find( obj => obj.id == nature.id ) || [`You are ${nature.name}!`];
+    messages.push(generateNatureMessagesHTML(nature, natureMessages));
+  }
+}
+
+function generateNatureMessagesHTML(nature, natureMessages) {
+  
 }
 
 function generatePkmnConfirmationHTML(quiz) {
