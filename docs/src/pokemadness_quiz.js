@@ -44,6 +44,7 @@ function generateQuestionHTML(question) {
   classList.push(question.type);
 
   // Relative order in determining final value for this question type
+  classList.push(`lv_${question.refinement || 0}`)
   classList.push(`lv_${question.type}_${question.refinement || 0}`)
 
   // Is this question conditional on a previous one?
@@ -69,6 +70,11 @@ function generateAnswerHTML(answer, question) {
     const possibleAnswer = question.answers[a];
     if(answer.val == possibleAnswer.val) {
       classList.push(`${question.type}_${answer.val}`)
+
+      if(isNaN(answer.val)) {
+        // Also save the answer as an index value
+        classList.push(`ans_${question.type}_${question.refinement || 0}_${a}`)
+      }
     }
     else {
       classList.push(`not_${question.type}_${possibleAnswer.val}`)

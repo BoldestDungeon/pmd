@@ -25,7 +25,7 @@
         "prompt": "Question 2a",
         "type": "pro",
         "refinement": 1,
-        "require_answer": 0,
+        "require_answer": "atk",
         "answers": [
           { "response": "Atk+ / Like Spicy",  "val": "atk" },
           { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk" },
@@ -36,7 +36,7 @@
         "prompt": "Question 2b",
         "type": "pro",
         "refinement": 1,
-        "require_answer": 1,
+        "require_answer": "def",
         "answers": [
           { "response": "Def+ / Like Sour",  "val": "def" },
           { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk" },
@@ -47,7 +47,7 @@
         "prompt": "Question 2c",
         "type": "pro",
         "refinement": 1,
-        "require_answer": 2,
+        "require_answer": "spd",
         "answers": [
           { "response": "Spd+ / Like Sweet",  "val": "spd" },
           { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk" },
@@ -66,7 +66,7 @@
       {
         "prompt": "Question 4a",
         "type": "con",
-        "require_answer": 0,
+        "require_answer": "atk",
         "answers": [
           { "response": "Atk- / Dislike Spicy",  "val": "atk" },
           { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk" },
@@ -76,7 +76,7 @@
       {
         "prompt": "Question 4b",
         "type": "con",
-        "require_answer": 1,
+        "require_answer": "def",
         "answers": [
           { "response": "Def- / Dislike Sour",  "val": "def" },
           { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk" },
@@ -86,7 +86,7 @@
       {
         "prompt": "Question 4c",
         "type": "con",
-        "require_answer": 2,
+        "require_answer": "spd",
         "answers": [
           { "response": "Spd- / Dislike Sweet",  "val": "spd" },
           { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk" },
