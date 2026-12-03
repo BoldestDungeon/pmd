@@ -143,8 +143,9 @@ TEXT BOXES / PERSONALITY QUIZ
   
   background: black;
   color: white;
-  border: 2px solid white;
+  border: 0.25em solid white;
   border-radius: 0.75em;
+  box-shadow: 0em 0em 0.4em black;
   
   font-family: consolas, 'courier new', monospace;
   font-weight: bold;
@@ -153,7 +154,7 @@ TEXT BOXES / PERSONALITY QUIZ
   display: none;
 }
 
-.textbox:nth-of-type(1 of .textbox) {
+.textbox:nth-child(1 of .textbox) {
   display: block;
 }
 
