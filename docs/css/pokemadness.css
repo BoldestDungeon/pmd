@@ -166,6 +166,26 @@ TEXT BOXES / PERSONALITY QUIZ
   display: none!important;
 }
 
+.next-message, 
+.textbox_popup {
+  position: absolute;
+  bottom: -0.25em;
+  right: -0.25em;
+  background: black;
+  color: white;
+  padding: 0.25em 1em;
+  border: 0.25em solid white;
+  border-radius: 0.5em;
+  box-shadow: 0 0 0.5em black;
+}
+
+.questions_wrapper {
+  display: none;
+}
+.welcome:has(.textbox:nth-last-child(1 of .textbox) :open) ~ .questions_wrapper {
+  display: block;
+}
+
 /*********************************************************
 KEYBOARD
 ********************************************************* */
@@ -250,7 +270,8 @@ KEYBOARD
 .keyboard:has(.h.kb_password .dB:open) > .f.kb_password {
   display: block;
 }
-.keyboard-entry ::marker {
+.keyboard-entry ::marker,
+.personality-quiz ::marker {
   content: '';
 }
 .keyboard-entry summary {
