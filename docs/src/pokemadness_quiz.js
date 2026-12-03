@@ -19,7 +19,7 @@ function generateWelcomeHTML(quiz) {
 }
 
 function generateWelcomeMessageHTML(text) {
-  return `<div class="welcome__message-wrapper">
+  return `<div class="textbox welcome__message-wrapper">
     <p class="message">${text}</p>
     <details class="next-message">
       <summary>${nextMessageText}</summary>
@@ -32,7 +32,7 @@ function generateQuestionListHTML(quiz) {
   // TODO: Shuffle questions?
 
   const questionHTML = questions.map(generateQuestionHTML).join('\n');
-  return `<div class="questions_wrapper>
+  return `<div class="textbox questions_wrapper>
     ${questionHTML}
   </div>`
 }
@@ -55,7 +55,7 @@ function generateQuestionHTML(question) {
 
   return `<div class="question ${classList.join(' ')}">
     <p class="question_prompt">${question.prompt}</p>
-    <div class="question_answers">
+    <div class="question_answers textbox_popup">
       ${answersHTML}
     </div>
   </div>`
@@ -77,4 +77,12 @@ function generateAnswerHTML(answer, question) {
   return `<details class="answer ${classList.join(' ')}">
     <summary>${answer.response}</summary>
   </details>`
+}
+
+function generateNatureConfirmationHTML(quiz) {
+
+}
+
+function generatePkmnConfirmationHTML(quiz) {
+  // TODO
 }
