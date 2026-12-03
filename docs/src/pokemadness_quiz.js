@@ -32,7 +32,7 @@ function generateQuestionListHTML(quiz) {
   // TODO: Shuffle questions?
 
   const questionHTML = questions.map(generateQuestionHTML).join('\n');
-  return `<div class="textbox questions_wrapper>
+  return `<div class="textbox questions_wrapper">
     ${questionHTML}
   </div>`
 }
@@ -92,7 +92,7 @@ function generateNatureConfirmationHTML(quiz) {
 }
 
 function generateNatureMessagesHTML(nature, natureMessages) {
-  
+
 }
 
 function generatePkmnConfirmationHTML(quiz) {
