@@ -4,6 +4,7 @@ let allPkmn = null;
 let natures = null;
 let types = null;
 let additionalTags = null;
+let allQuizzes = null;
 
 const gen9start = 906;
 const maxGen8fam = 468;
@@ -150,12 +151,14 @@ function loadData() {
   const naturesAsync = fetch('/pmd/data/natures.json').then( resp => resp.json() ).then(data => { natures = data }).catch( err => {console.log(err) });
   const typesAsync = fetch('/pmd/data/types.json').then( resp => resp.json() ).then(data => { types = data }).catch( err => {console.log(err) });
   const tagsAsync = fetch('/pmd/data/tags.json').then(resp => resp.json() ).then(data => { additionalTags = data }).catch( err => {console.log(err)});
+  const quizzesAsync = fetch('/pmd/data/quiz-list.json').then(resp => resp.json() ).then(data => { allQuizzes = data }).catch( err => {console.log(err)});
 
   return Promise.all([ 
     allPkmnAsync, 
     naturesAsync, 
     typesAsync, 
     tagsAsync,
+    quizzesAsync,
   ]);
 }
 function copyresult(){ 
