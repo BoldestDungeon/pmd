@@ -1,86 +1,96 @@
 [
   {
     "name": "Demo: Nature & Type",
+    "include_types": true,
+    "welcome_messages": [
+      "Welcome!",
+      "You are about to enter a fantastic world filled with amazing creatures.",
+      "The way forward will open soon. While we wait, I'd like to get to know you better.",
+      "Do you mind if I ask you a few questions?",
+      "...",
+      "I'll take that as a 'yes'!",
+      "Are you ready?"
+    ],
     "questions": [
       {
         "prompt": "Question 1",
-        "type": "nature+",
+        "type": "pro",
         "answers": [
-          { "response": "Atk+ / Like Spicy", "val": "atk+" },
-          { "response": "Def+ / Like Sour", "val": "def+" },
-          { "response": "Speed+ / Like Sweet",  "val": "spd+" }
+          { "response": "Atk+ / Like Spicy", "val": "atk" },
+          { "response": "Def+ / Like Sour", "val": "def" },
+          { "response": "Speed+ / Like Sweet",  "val": "spd" }
         ]
       },
       {
         "prompt": "Question 2a",
-        "type": "nature+",
+        "type": "pro",
         "refinement": 1,
         "require_answer": 0,
         "answers": [
-          { "response": "Atk+ / Like Spicy",  "val": "atk+" },
-          { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk+" },
-          { "response": "Sp. Def+ / Like Bitter", "val": "sp_def+" }
+          { "response": "Atk+ / Like Spicy",  "val": "atk" },
+          { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk" },
+          { "response": "Sp. Def+ / Like Bitter", "val": "sp_def" }
         ]
       },
       {
         "prompt": "Question 2b",
-        "type": "nature+",
+        "type": "pro",
         "refinement": 1,
         "require_answer": 1,
         "answers": [
-          { "response": "Def+ / Like Sour",  "val": "def+" },
-          { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk+" },
-          { "response": "Sp. Def+ / Like Bitter", "val": "sp_def+" }
+          { "response": "Def+ / Like Sour",  "val": "def" },
+          { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk" },
+          { "response": "Sp. Def+ / Like Bitter", "val": "sp_def" }
         ]
       },
       {
         "prompt": "Question 2c",
-        "type": "nature+",
+        "type": "pro",
         "refinement": 1,
         "require_answer": 2,
         "answers": [
-          { "response": "Spd+ / Like Sweet",  "val": "spd+" },
-          { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk+" },
-          { "response": "Sp. Def+ / Like Bitter", "val": "sp_def+" }
+          { "response": "Spd+ / Like Sweet",  "val": "spd" },
+          { "response": "Sp. Atk+ / Like Dry",  "val": "sp_atk" },
+          { "response": "Sp. Def+ / Like Bitter", "val": "sp_def" }
         ]
       },
       {
         "prompt": "Question 3",
-        "type": "nature-",
+        "type": "con",
         "answers": [
-          { "response": "Atk- / Dislike Spicy", "val": "atk-" },
-          { "response": "Def- / Dislike Sour", "val": "def-" },
-          { "response": "Speed- / Dislike Sweet",  "val": "spd-" }
+          { "response": "Atk- / Dislike Spicy", "val": "atk" },
+          { "response": "Def- / Dislike Sour", "val": "def" },
+          { "response": "Speed- / Dislike Sweet",  "val": "spd" }
         ]
       },
       {
         "prompt": "Question 4a",
-        "type": "nature-",
+        "type": "con",
         "require_answer": 0,
         "answers": [
-          { "response": "Atk- / Dislike Spicy",  "val": "atk-" },
-          { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk-" },
-          { "response": "Sp. Def- / Dislike Bitter", "val": "sp_def-" }
+          { "response": "Atk- / Dislike Spicy",  "val": "atk" },
+          { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk" },
+          { "response": "Sp. Def- / Dislike Bitter", "val": "sp_def" }
         ]
       },
       {
         "prompt": "Question 4b",
-        "type": "nature-",
+        "type": "con",
         "require_answer": 1,
         "answers": [
-          { "response": "Def- / Dislike Sour",  "val": "def-" },
-          { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk-" },
-          { "response": "Sp. Def- / Dislike Bitter", "val": "sp_def-" }
+          { "response": "Def- / Dislike Sour",  "val": "def" },
+          { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk" },
+          { "response": "Sp. Def- / Dislike Bitter", "val": "sp_def" }
         ]
       },
       {
         "prompt": "Question 4c",
-        "type": "nature-",
+        "type": "con",
         "require_answer": 2,
         "answers": [
-          { "response": "Spd- / Dislike Sweet",  "val": "spd-" },
-          { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk-" },
-          { "response": "Sp. Def- / Dislike Bitter", "val": "sp_def-" }
+          { "response": "Spd- / Dislike Sweet",  "val": "spd" },
+          { "response": "Sp. Atk- / Dislike Dry",  "val": "sp_atk" },
+          { "response": "Sp. Def- / Dislike Bitter", "val": "sp_def" }
         ]
       },
 

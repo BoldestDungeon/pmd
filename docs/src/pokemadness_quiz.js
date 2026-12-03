@@ -1,0 +1,80 @@
+const nextMessageText = 'Next ▷'
+
+function generateQuizHTML(quiz) {
+  return `<div class="personality-quiz">
+    ${generateWelcomeHTML(quiz)}
+    ${generateQuestionListHTML(quiz)}
+    ${generateNatureConfirmationHTML(quiz)}
+    ${generatePkmnConfirmationHTML(quiz)}
+  </div>`;
+}
+
+function generateWelcomeHTML(quiz) {
+  const messages = quiz.welcome_messages || [ 'Missing welcome_messages' ];
+
+  const messageHTML = messages.map(generateWelcomeMessageHTML).join('\n');
+  return `<div class="welcome">
+    ${messageHTML}
+  </div>`
+}
+
+function generateWelcomeMessageHTML(text) {
+  return `<div class="welcome__message-wrapper">
+    <p class="message">${text}</p>
+    <details class="next-message">
+      <summary>${nextMessageText}</summary>
+    </details>
+  </div>`
+}
+
+function generateQuestionListHTML(quiz) {
+  const questions = quiz.questions || [];
+  // TODO: Shuffle questions?
+
+  const questionHTML = questions.map(generateQuestionHTML).join('\n');
+  return `<div class="questions_wrapper>
+    ${questionHTML}
+  </div>`
+}
+
+function generateQuestionHTML(question) {
+  const classList = [];
+
+  // Possibile values: pro, con, type
+  classList.push(question.type);
+
+  // Relative order in determining final value for this question type
+  classList.push(`lv_${question.type}_${question.refinement || 0}`)
+
+  // Is this question conditional on a previous one?
+  if(!isNaN(question.require_answer)) {
+    classList.push(`if_${question.type}_${question.require_answer}`)
+  }
+
+  const answersHTML = question.answers.map( (answer) => generateAnswerHTML(answer, question));
+
+  return `<div class="question ${classList.join(' ')}">
+    <p class="question_prompt">${question.prompt}</p>
+    <div class="question_answers">
+      ${answersHTML}
+    </div>
+  </div>`
+}
+
+function generateAnswerHTML(answer, question) {
+  const classList = [];
+
+  // Track this attribute and the attributes it was chosen over
+  for(let a=0; a<question.answers.length; a++) {
+    const possibleAnswer = question.answers[a];
+    if(answer.val == possibleAnswer.val) {
+      classList.push(`${question.type}_${answer.val}`)
+    }
+    else {
+      classList.push(`not_${question.type}_${possibleAnswer.val}`)
+    }
+  }
+  return `<details class="answer ${classList.join(' ')}">
+    <summary>${answer.response}</summary>
+  </details>`
+}
