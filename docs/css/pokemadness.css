@@ -153,7 +153,7 @@ TEXT BOXES / PERSONALITY QUIZ
   display: none;
 }
 
-.textbox:first-of-type {
+.textbox:nth-of-type(1 of .textbox) {
   display: block;
 }
 

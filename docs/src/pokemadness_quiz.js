@@ -32,7 +32,7 @@ function generateQuestionListHTML(quiz) {
   // TODO: Shuffle questions?
 
   const questionHTML = questions.map(generateQuestionHTML).join('\n');
-  return `<div class="textbox questions_wrapper">
+  return `<div class="questions_wrapper">
     ${questionHTML}
   </div>`
 }
@@ -51,9 +51,9 @@ function generateQuestionHTML(question) {
     classList.push(`if_${question.type}_${question.require_answer}`)
   }
 
-  const answersHTML = question.answers.map( (answer) => generateAnswerHTML(answer, question));
+  const answersHTML = question.answers.map( (answer) => generateAnswerHTML(answer, question)).join('\n');
 
-  return `<div class="question ${classList.join(' ')}">
+  return `<div class="textbox question ${classList.join(' ')}">
     <p class="question_prompt">${question.prompt}</p>
     <div class="question_answers textbox_popup">
       ${answersHTML}
