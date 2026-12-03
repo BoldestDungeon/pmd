@@ -186,6 +186,46 @@ TEXT BOXES / PERSONALITY QUIZ
   display: block;
 }
 
+.question.lv_con_1,
+.question.lv_pro_1,
+.question.lv_type_1 {
+  display: none;
+}
+
+.question:has(.con_atk:open) ~ .if_con_atk,
+.question:has(.con_def:open) ~ .if_con_def,
+.question:has(.con_spd:open) ~ .if_con_spd,
+.question:has(.con_sp_atk:open) ~ .if_con_sp_atk,
+.question:has(.con_sp_def:open) ~ .if_con_sp_def,
+.question:has(.pro_atk:open) ~ .if_pro_atk,
+.question:has(.pro_def:open) ~ .if_pro_def,
+.question:has(.pro_spd:open) ~ .if_pro_spd,
+.question:has(.pro_sp_atk:open) ~ .if_pro_sp_atk,
+.question:has(.pro_sp_def:open) ~ .if_pro_sp_def {
+  display: block;
+}
+
+.questions_wrapper:has(.not_type_0:open) .type_0,
+.questions_wrapper:has(.not_type_1:open) .type_1,
+.questions_wrapper:has(.not_type_2:open) .type_2,
+.questions_wrapper:has(.not_type_3:open) .type_3,
+.questions_wrapper:has(.not_type_4:open) .type_4,
+.questions_wrapper:has(.not_type_5:open) .type_5,
+.questions_wrapper:has(.not_type_6:open) .type_6,
+.questions_wrapper:has(.not_type_7:open) .type_7,
+.questions_wrapper:has(.not_type_8:open) .type_8,
+.questions_wrapper:has(.not_type_9:open) .type_9,
+.questions_wrapper:has(.not_type_10:open) .type_10,
+.questions_wrapper:has(.not_type_11:open) .type_11,
+.questions_wrapper:has(.not_type_12:open) .type_12,
+.questions_wrapper:has(.not_type_13:open) .type_13,
+.questions_wrapper:has(.not_type_14:open) .type_14,
+.questions_wrapper:has(.not_type_15:open) .type_15,
+.questions_wrapper:has(.not_type_16:open) .type_16,
+.questions_wrapper:has(.not_type_17:open) .type_17 {
+  display: none;
+}
+
 /*********************************************************
 KEYBOARD
 ********************************************************* */
