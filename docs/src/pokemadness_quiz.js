@@ -48,7 +48,7 @@ function generateQuestionHTML(question) {
   classList.push(`lv_${question.type}_${question.refinement || 0}`)
 
   // Is this question conditional on a previous one?
-  if(!isNaN(question.require_answer)) {
+  if(!isNaN(question.require_answer) || typeof(question.require_answer) == 'string') {
     classList.push(`if_${question.type}_${question.require_answer}`)
   }
 
