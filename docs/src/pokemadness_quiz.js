@@ -50,6 +50,7 @@ function generateQuestionHTML(question) {
   // Is this question conditional on a previous one?
   if(!isNaN(question.require_answer) || typeof(question.require_answer) == 'string') {
     classList.push(`if_${question.type}_${question.require_answer}`)
+    classList.push('conditional');
   }
 
   const answersHTML = question.answers.map( (answer) => generateAnswerHTML(answer, question)).join('\n');
